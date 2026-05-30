@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+services/nlp/faiss_product.index
+services/nlp/models/
+*.index
+.DS_Store
